@@ -18,7 +18,7 @@ str_delete_data: 'Elimina dati personali'
 str_back: 'Indietro'
 str_language: 'Italiano'
 str_goto_beach: 'Vai in Spiaggia'
-str_at_beach: 'Sei in Spiaggia.'
+str_at_beach: 'Sei alla Spiaggia.'
 str_goto_arcade: 'Vai alla Sala Giochi'
 str_at_arcade: 'Sei alla Sala Giochi.'
 str_goto_catcafe: 'Vai al Cat Café'
@@ -38,13 +38,13 @@ str_toggle_titles_message: Premi {a_button} per iniziare o smettere di scambiare
 str_check_inboxes: Controlla i pass in arrivo
 str_toggle_titles_on: (ON)
 str_toggle_titles_off: (OFF)
-str_toggle_titles: Attiva giochi
+str_toggle_titles: Attiva Giochi
 str_write_patches: Installa patch
 str_clear_spr_cache: Pulisci cache spr
 str_report_mii_name: 'Nome Mii: %s'
 str_report_mario_kart_7_greeting: 'Saluto: %s'
-str_report_mii_plaza_last_game: 'Ultimo gioco: %s'
-str_report_mii_plaza_country: 'Nazionalità: %s - %s'
+str_report_mii_plaza_last_game: 'Ultimo Gioco: %s'
+str_report_mii_plaza_country: 'Nazione: %s - %s'
 str_report_mii_plaza_greeting: 'Saluto: %s'
 str_report_mii_plaza_custom_message: 'Il tuo messaggio: %s'
 str_report_mii_plaza_custom_reply: 'La loro risposta: %s'
@@ -54,13 +54,13 @@ str_b_cancel: '{b_button} Annulla'
 str_a_ok: '{a_button} Ok'
 str_update_patches: Aggiorna patch
 str_update_patches_desc: Per installare correttamente NetPass verranno create 
-  delle patch. Per farle funzionare, assicurati di aver abilitato "Enable 
-  loading external FIRMs and modules" nelle impostazioni di Luma3DS. Per aprire 
-  le impostazioni, spegni la console e tieni premuto {select_button} mentre 
-  accendi {power_button} la console. Puoi farlo anche dopo aver installato le 
-  patch.
-str_update_patches_error_desc: Si è verificato un errore nell'aggiornamento 
-  delle patch. Segnala questo errore su GitLab, GBATemp o Discord. 
+  delle patch ai sysmodules. Per fare in modo che funzionino, assicurati di aver
+  abilitato "Enable loading external FIRMs and modules" nelle impostazioni di 
+  Luma3DS. Per aprire le impostazioni, spegni la console e tieni premuto 
+  {select_button} mentre accendi {power_button} la console. Puoi farlo anche 
+  dopo aver installato le patch.
+str_update_patches_error_desc: Qualcosa è andato storto nell'aggiornamento delle
+  patch. Per favore segnala questo errore su GitLab, GBATemp o Discord. 
   https://netpass.cafe/discord
 str_update_patches_poweroff_desc: Patch aggiornate con successo! La console si 
   riavvierà a breve.
@@ -79,29 +79,29 @@ str_about_localisation: Traduzioni
 str_about_netpass_community: La community di NetPass
 str_about_special_thanks: Ringraziamenti speciali
 str_about_production_cat: Gatto di produzione
-str_about_special_thanks_txt: La community homebrew 3DS, per la documentazione e
-  il reverse-engineering
+str_about_special_thanks_txt: La comunità homebrew 3DS, per la documentazione e 
+  la decompilazione
 str_scan_qr: Scansiona codice QR
 str_x_switch_camera: '{x_button} Cambia fotocamera'
 str_prompt_verify: Sei sicuro di voler verificare questo 3DS?
 str_welcome: Benvenuto su NetPass
 str_welcome_message: Prima di avviare NetPass, ti preghiamo di leggere e 
-  accettare sia le nostre regole che la Politica sulla Privacy.
+  accettare sia le nostre regole che la politica sulla privacy.
 str_view_rules: Vedi regole
-str_view_privacy: Vedi Politica sulla Privacy
+str_view_privacy: Vedi politica sulla privacy
 str_continue: Continua
-str_bg_music: 'Musica:'
+str_bg_music: 'Musica di sottofondo'
 str_update_patches_poweroff_clear_desc: Patch rimosse con successo! La console 
   verrà riavviata a breve.
 str_skip: Salta
 str_install: Installa
 str_remove: Rimuovi
-str_prompt_dl_pass: Sei sicuro di voler scaricare questo streetpass?
+str_prompt_dl_pass: Sei sicuro di voler scaricare questo pass?
 str_report_integration: Questo messaggio proviene da un'integrazione. Per 
   segnalarlo, invia un messaggio al team di moderazione dell'integrazione in 
   questione.
 str_bad_os_version: "NetPass richiede una versione di sistema pari a 11.15.0 o superiore
-  per funzionare correttamente. Sembra che tu stia usando una versione più vecchia.
+  per funzionare correttamente. Sembra però che tu stia usando una versione più vecchia.
   Aggiorna il sistema e avvia nuovamente NetPass.\n\nPremi un tasto qualsiasi per
   uscire"
 str_date: '%d/%m/%Y'
@@ -113,8 +113,8 @@ str_banned: "Sei stato bannato da\nNetPass. Motivo:\n%s\n\nInizio ban: %s\nFine 
 str_new_version: "Nuova versione di NetPass disponibile:\nv%d.%d.%d!\n\nVuoi aggiornare
   NetPass adesso?"
 str_enter_event_location: Sei sicuro di voler entrare nell'evento "%s"?
-str_new_version_failed: Installazione fallita. È possibile reinstallare NetPass 
-  tramite Universal Updater o tramite codice QR.
+str_new_version_failed: Installazione della nuova versione fallita. È possibile 
+  reinstallare NetPass tramite Universal Updater o tramite codice QR.
 str_report_list_empty: La lista delle segnalazioni è vuota.
 str_logging: 'Log:'
 str_logging_none: Nessuno
@@ -126,16 +126,16 @@ str_failed_to_authenticate: Autenticazione fallita! Riprova più tardi. Se il
 str_already_registered: "Errore: Console già registrata!\n\nSe stai usando, o hai
   usato un emulatore in passato, assicurati di aver sincronizzato il file sdmc:/config/netpass/nid_pwd.bin
   tra l'emulatore e la console."
-str_backup_nid_pwd: "Netpass creerà il file seguente per autenticare la tua console,
+str_backup_nid_pwd: "NetPass creerà il file seguente per autenticare la tua console,
   assicurati di crearne un backup!\nsdmc:/config/netpass/nid_pwd.bin"
-str_set_time: Netpass funziona correttamente solo se l'orologio del sistema è 
+str_set_time: NetPass funziona correttamente solo se l'orologio del sistema è 
   corretto. Assicurati che lo sia!
 str_time_correct: Sei sicuro che la data e l'ora della console siano corrette?
 str_time_success: Ora impostata con successo! Riavvio di NetPass in corso...
 str_time_failed: Impostazione dell'orario fallita!
 str_scam_warning: NetPass è un software gratuito e open source. Se hai pagato 
-  per averlo, chiedi immediatamente un rimborso.
-str_spotpass: Notizie di SpotPass
+  per averlo, sei stato truffato e dovresti chiedere un rimborso.
+str_spotpass: Notizie SpotPass
 str_luma_external_firms: Pare che tu abbia installato le patch ma non le abbia 
   ancora attivate in Luma3DS. Perché funzionino, è necessario attivare «Enable 
   loading external FIRMs and modules» nelle impostazioni di Luma3DS. Per 
@@ -145,5 +145,5 @@ str_warning: "Hai ricevuto un avvertimento: %s\nOra: %s\nAssicurati di aver riso
   il problema prima di ignorare questo avvertimento!"
 str_b_dismiss_warning: '{b_button} Ignora avvertimento!'
 str_warning_dismissed: Avvertimento ignorato con successo! Si prega di riavviare
-  NetPass per continuare a utilizzarlo.
+  NetPass per continuare a utilizzare il software.
 str_warning_dismissed_failed: Impossibile ignorare l'avvertimento.
