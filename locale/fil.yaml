@@ -138,3 +138,15 @@ str_time_success: Matagumpay na na-set ang oras! Nire-restart na ngayon ang
 str_time_failed: Nabigong i-set ang oras!
 str_scam_warning: Libre at open source na software ang NetPass. Kung nagbayad ka
   para i-install ito, na-scam ka at dapat kang humingi ng refund.
+str_spotpass: Balita sa Spotpass
+str_luma_external_firms: Mukhang nainstall mo na ang mga patch pero hindi 
+  gumagana sa Luma3DS pa. Para gumana, kailangang i-enable ang "Enable loading 
+  eternal FIRMs and modules" sa settings ng Luma3DS. Para pumanta sa settings, 
+  sarain ang console at pindutin ang {select_button} habang bumubukas ang 
+  console.
+str_warning: "Natanggap ka ng isang warning: %s\nOras : %s\nPakialis ang warning pagkatapos
+  na siguradong naayusin mo na ang isyung ito!"
+str_b_dismiss_warning: '{b_button} Alisin ang warning!'
+str_warning_dismissed: Inalis na ang warning! Pakirestart na ang NetPass para 
+  magamitin ulit.
+str_warning_dismissed_failed: Nabigong alisin ang warning.
